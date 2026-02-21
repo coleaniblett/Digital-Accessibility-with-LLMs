@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="P5: Automating Digital Accessibility — a Georgia Tech C4G project partnering with Vision Aid to build LLM-powered tools for WCAG compliance analysis and automated accessibility remediation.">
+  <meta name="robots" content="index, follow">
+  <title>P5: Automating Digital Accessibility | Georgia Tech C4G</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Skip to main content -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Navigation -->
+  <header class="navbar" role="banner">
+    <nav class="navbar-inner" aria-label="Primary navigation">
+      <a href="#hero" class="navbar-brand">P5: Digital Accessibility</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#deliverables">Deliverables</a></li>
+        <li><a href="#lighthouse">Lighthouse</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <h1 id="hero-heading">Automating Digital Accessibility</h1>
+        <p class="hero-subtitle">Building LLM-powered tools that make the web more accessible for people with visual impairments.</p>
+        <p class="hero-partner">A <strong>Computing for Good</strong> project at Georgia Tech, in partnership with <a href="https://dat.visionaid.org/">Vision Aid Digital Accessibility Testing</a>.</p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="accent-bar"></div>
+          <h2 id="about-heading">About the Project</h2>
+        </div>
+        <div class="about-content">
+          <p>We are partnering with the <strong>Vision Aid Digital Accessibility Testing Team</strong> to build LLM-powered tools that automate digital accessibility analysis and remediation. Our system analyzes webpage source code, identifies WCAG compliance issues, and generates structured reports with proposed fixes. A secondary tool will use these reports to automate code-level accessibility corrections.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Goal Section -->
+    <section id="goal" aria-labelledby="goal-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="accent-bar"></div>
+          <h2 id="goal-heading">Our Goal</h2>
+        </div>
+        <div class="goal-content">
+          <blockquote>
+            <p>Reduce the time required to produce digital accessibility reports from hours to minutes using large language models, and automate the application of accessibility fixes to front-end code — making the web more accessible for people with visual impairments.</p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" aria-labelledby="team-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="accent-bar"></div>
+          <h2 id="team-heading">Our Team</h2>
+          <p>Five Georgia Tech students working together to advance digital accessibility.</p>
+        </div>
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-card-initial" aria-hidden="true">AH</div>
+            <h3>Annika Hildebrandt</h3>
+            <p>Team Member</p>
+          </article>
+          <article class="team-card">
+            <div class="team-card-initial" aria-hidden="true">AY</div>
+            <h3>Andrew Yin</h3>
+            <p>Team Member</p>
+          </article>
+          <article class="team-card">
+            <div class="team-card-initial" aria-hidden="true">CN</div>
+            <h3>Cole Niblett</h3>
+            <p>Team Member</p>
+          </article>
+          <article class="team-card">
+            <div class="team-card-initial" aria-hidden="true">NF</div>
+            <h3>Nicholas Fulton</h3>
+            <p>Team Member</p>
+          </article>
+          <article class="team-card">
+            <div class="team-card-initial" aria-hidden="true">MM</div>
+            <h3>Mariana Mendez</h3>
+            <p>Team Member</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deliverables Section -->
+    <section id="deliverables" aria-labelledby="deliverables-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="accent-bar"></div>
+          <h2 id="deliverables-heading">Deliverables</h2>
+          <p>The key outputs our team is building for Vision Aid.</p>
+        </div>
+        <ol class="deliverables-list">
+          <li>
+            <strong>Accessibility Report Generator</strong> — Analyze static webpage code for WCAG compliance issues and produce structured reports with proposed fixes.
+          </li>
+          <li>
+            <strong>Automated Webpage Editor</strong> — Generate code-level fixes for identified accessibility issues, enabling rapid remediation.
+          </li>
+          <li>
+            <strong>Chrome Browser Extension</strong><span class="stretch">Stretch Goal</span> — Apply accessibility fixes directly in-browser for end users.
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Lighthouse Scores Section -->
+    <section id="lighthouse" aria-labelledby="lighthouse-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="accent-bar"></div>
+          <h2 id="lighthouse-heading">Lighthouse Scores</h2>
+          <p>Measuring the quality of this website across four key categories.</p>
+        </div>
+        <div class="lighthouse-grid">
+          <div class="lighthouse-card">
+            <h3>Performance</h3>
+            <span class="lighthouse-score">[score]</span>
+          </div>
+          <div class="lighthouse-card">
+            <h3>Accessibility</h3>
+            <span class="lighthouse-score">[score]</span>
+          </div>
+          <div class="lighthouse-card">
+            <h3>Best Practices</h3>
+            <span class="lighthouse-score">[score]</span>
+          </div>
+          <div class="lighthouse-card">
+            <h3>SEO</h3>
+            <span class="lighthouse-score">[score]</span>
+          </div>
+        </div>
+        <p class="lighthouse-note">Scores measured via Chrome DevTools Lighthouse on the home page.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <p>Georgia Tech CS 6150 — Computing for Good</p>
+      <p>Partner: <a href="https://dat.visionaid.org/">Vision Aid Digital Accessibility Testing Team</a></p>
+      <p>&copy; 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
